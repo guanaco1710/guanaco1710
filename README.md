@@ -2,7 +2,7 @@
 
 **Junior Developer · Java/Spring Boot · AWS · Ciberseguridad (Pentesting) · Preparando eJPT**
 
-📍 Alzira, Valencia (España) · 🟢 Buscando mi primer puesto
+📍 Alzira, Valencia (España) · 🟢 Buscando mi primer puesto · 🌐 [Portfolio](https://guanaco1710.github.io)
 
 Desarrollador backend con formación en DAM y experiencia real en Java/Spring Boot, microservicios y AWS, que se está especializando en ciberseguridad ofensiva (Curso de Especialización en Ciberseguridad, IES San Vicent Ferrer). Mi enfoque: entender cómo se construyen los sistemas para saber cómo se rompen y cómo se protegen.
 
